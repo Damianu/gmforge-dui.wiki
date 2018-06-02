@@ -5,7 +5,7 @@ Example:
 <b>
 Click this!
 <click>
-<executeaction name="Saving Throw" choice="Str">
+<executeaction dui_name="Saving Throw" dui_choice="Str">
 </click>
 </b>
 ```
