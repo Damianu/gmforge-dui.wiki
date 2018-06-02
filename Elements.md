@@ -16,7 +16,7 @@ Gets replaced with elements of array specified as lookup, replaces %key% with in
 
 Example:
 ```html
-<loop lookup="skills" key="target">
+<loop dui_lookup="skills" dui_key="target">
 <div dui_cond="traverse{%target%.current}">traverse{%target%.name}</div>
 </loop>
 ```
