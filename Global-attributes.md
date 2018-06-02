@@ -2,7 +2,7 @@
 Evaluates argument, if result is false element gets removed.
 
 Example:
-```
+```html
 <div dui_cond="@c.stats.strength > 10">
 Your strength is above 10!
 </div>
