@@ -2,7 +2,7 @@
 Turns parent element into clickable button. Child nodes should be event actions.
 
 Example:
-```
+```html
 <b>
 Click this!
 <click>
@@ -15,7 +15,7 @@ Click this!
 Gets replaced with elements of array specified as lookup, replaces %key% with index of current element.
 
 Example:
-```
+```html
 <loop lookup="skills" key="target">
 <div dui_cond="traverse{%target%.current}">traverse{%target%.name}</div>
 </loop>
