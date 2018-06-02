@@ -1,5 +1,6 @@
 # Click
 Turns parent element into clickable button. Child nodes should be event actions.
+
 Example:
 ```
 <b>
