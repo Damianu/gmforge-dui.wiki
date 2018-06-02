@@ -20,4 +20,5 @@ Example:
 # editval
 
 Specifies what value of property should be changed, to be used with edit.
+
 Possible values: current, min, max
