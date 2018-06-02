@@ -14,7 +14,7 @@ Makes element editable field linked to character's property
 
 Example:
 ```html
-<div><b>Armor Class&nbsp;</b><span dui_edit="counters.ac"></span></div>
+<div><b>Armor Class</b><span dui_edit="counters.ac"></span></div>
 ```
 
 # editval
@@ -25,5 +25,5 @@ Possible values: current, min, max
 
 Example:
 ```html
-<div><b>Hit Points&nbsp;</b><span dui_edit="counters.hp"></span>&nbsp;/&nbsp;<span dui_edit="counters.hp" dui_editval="max"></span></div>
+<div><b>Hit Points</b><span dui_edit="counters.hp"></span>&nbsp;/&nbsp;<span dui_edit="counters.hp" dui_editval="max"></span></div>
 ```
