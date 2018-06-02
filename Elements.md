@@ -10,3 +10,15 @@ Click this!
 </click>
 </b>
 ```
+
+# Loop
+Gets replaced with elements of array specified as lookup, replaces %key% with index of current element.
+
+Example:
+```
+<loop lookup="skills" key="target">
+<div dui_cond="traverse{%target%.current}">traverse{%target%.name}</div>
+</loop>
+```
+Displays list of skills that character is profficient with.
+```
