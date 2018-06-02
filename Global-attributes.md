@@ -25,5 +25,5 @@ Possible values: current, min, max
 
 Example:
 ```html
-<div><b>Hit Points&nbsp;</b><span dui_edit="counters.hp"></span>&nbsp;/&nbsp;<span dui_edit="counters.hp" dui_editval="max"></span>&nbsp;<i>(traverse{counters.hit.current})</i></div>
+<div><b>Hit Points&nbsp;</b><span dui_edit="counters.hp"></span>&nbsp;/&nbsp;<span dui_edit="counters.hp" dui_editval="max"></span></div>
 ```
