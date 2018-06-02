@@ -1,5 +1,5 @@
 # Click
-Turns parent element into clickable button.
+Turns parent element into clickable button. Child nodes should be event actions.
 Example:
 ```
 <b>
@@ -9,10 +9,3 @@ Click this!
 </click>
 </b>
 ```
-## Actions:
-### executeaction
-Executes action from charactersheet
-
-**Arguments:**
-- **name** - Name of the action
-- **choice** *(optional)* - Choice to execute
